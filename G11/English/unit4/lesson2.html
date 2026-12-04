@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Word families · الحصة 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#152238; --ink-soft:#41506b; --paper:#F5F3EC; --card:#ffffff; --wire:#CDC6B6;
+  --teal:#0E9C8C; --teal-dark:#0a6e63; --teal-soft:#E1F3F0;
+  --amber:#E7973A; --amber-soft:#FBEDDB; --amber-dark:#a8620f;
+  --coral:#E4644E; --coral-soft:#FBE7E2; --coral-dark:#b8412c;
+  --indigo:#4C5FD5; --indigo-soft:#E7E9FB;
+  --plum:#8A4FC0; --plum-soft:#F1E8FA;
+  --green:#2E9E63; --green-soft:#E1F2E8; --red:#D8463F; --red-soft:#FAE3E2;
+  --bar:#152238; --bar-ink:#ffffff; --bar-sub:#b9c2d6;
+  --shadow:0 10px 30px rgba(21,34,56,.10);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ink:#E9EDF4; --ink-soft:#A9B4C6; --paper:#11161E; --card:#1A212C; --wire:#34404F;
+    --teal:#2BB8A7; --teal-dark:#5FD6C6; --teal-soft:#123331;
+    --amber:#E9A24F; --amber-soft:#35291A; --amber-dark:#F0BC72;
+    --coral:#EE7D69; --coral-soft:#3A221F; --coral-dark:#F39B8B;
+    --indigo:#8D9BF0; --indigo-soft:#1F2442;
+    --plum:#B88BE6; --plum-soft:#2C2240;
+    --green:#5CC98E; --green-soft:#16301F; --red:#F0766F; --red-soft:#3A1E1D;
+    --bar:#243044; --bar-ink:#ffffff; --bar-sub:#b9c2d6;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+    --ink:#E9EDF4; --ink-soft:#A9B4C6; --paper:#11161E; --card:#1A212C; --wire:#34404F;
+    --teal:#2BB8A7; --teal-dark:#5FD6C6; --teal-soft:#123331;
+    --amber:#E9A24F; --amber-soft:#35291A; --amber-dark:#F0BC72;
+    --coral:#EE7D69; --coral-soft:#3A221F; --coral-dark:#F39B8B;
+    --indigo:#8D9BF0; --indigo-soft:#1F2442;
+    --plum:#B88BE6; --plum-soft:#2C2240;
+    --green:#5CC98E; --green-soft:#16301F; --red:#F0766F; --red-soft:#3A1E1D;
+    --bar:#243044; --bar-ink:#ffffff; --bar-sub:#b9c2d6;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background-color:var(--paper);color:var(--ink);
+  font-family:"Tajawal",Tahoma,"Segoe UI",sans-serif;line-height:1.75;
+  background-image:radial-gradient(var(--wire) .8px,transparent .8px);background-size:26px 26px}
+body.big .wrap{zoom:1.3}
+.wrap{max-width:920px;margin:0 auto;padding:20px 18px 60px}
+h1,h2,h3{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:600;line-height:1.35;margin:0}
+.k{font-family:"Reem Kufi",Tahoma,sans-serif}
+.en{direction:ltr;unicode-bidi:isolate;font-family:"Tajawal",system-ui,sans-serif}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:var(--bar);color:var(--bar-ink);border-radius:16px;padding:14px 20px;box-shadow:var(--shadow);margin-bottom:18px}
+.topbar h1{font-size:21px}
+.topbar .sub{font-size:13px;color:var(--bar-sub)}
+.tb-r{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.badge{background:var(--teal);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;font-family:"Reem Kufi",Tahoma,sans-serif;white-space:nowrap}
+.zoom,.off{background:transparent;color:var(--bar-ink);border:1.5px solid var(--bar-sub);border-radius:999px;padding:5px 12px;
+  font-family:"Reem Kufi",Tahoma,sans-serif;font-size:12px;cursor:pointer;white-space:nowrap;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.off.ok{border-color:#5CC98E;color:#8BE0B0}
+.zoom:focus-visible,.off:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.card{background:var(--card);border-radius:18px;padding:26px;box-shadow:var(--shadow);border:1px solid var(--wire)}
+.eyebrow{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:13px;color:var(--teal-dark);background:var(--teal-soft);
+  display:inline-block;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+h2.title{font-size:26px;margin-bottom:8px}
+h3.sec{font-size:18px;margin:22px 0 4px}
+.lead{color:var(--ink-soft);font-size:16px;margin:0 0 8px}
+.hint{font-size:14px;color:var(--amber-dark);background:var(--amber-soft);border-radius:10px;
+  padding:9px 14px;display:inline-flex;gap:8px;align-items:center;margin-top:6px}
+.dfn{background:var(--teal-soft);border:1.5px solid var(--teal);border-radius:14px;padding:16px 18px;margin:14px 0}
+.dfn .dfn-t{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--teal-dark);margin-bottom:4px}
+.dfn .dfn-b{font-size:17px;line-height:1.7}
+.dfn .dfn-b b{color:var(--teal-dark)}
+.example{display:flex;gap:14px;align-items:flex-start;background:var(--coral-soft);
+  border:1.5px dashed var(--coral);border-radius:14px;padding:14px 16px;margin:14px 0}
+.example .ex-ic{font-size:30px;flex-shrink:0}
+.example .ex-h{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--coral-dark);margin-bottom:3px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.example .ex-b{font-size:14.5px;line-height:1.75}
+.example .ex-b b{color:var(--coral-dark)}
+.tag{font-size:11.5px;font-family:"Reem Kufi",Tahoma,sans-serif;border-radius:999px;padding:1px 10px;border:1px solid var(--plum);color:var(--plum);background:var(--card)}
+.your{margin-top:14px;border:1.5px dashed var(--green);background:var(--green-soft);color:var(--green);border-radius:12px;padding:10px 14px;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:15px}
+.your .en{font-family:"Tajawal",sans-serif;font-weight:700}
+.teacher{background:var(--bar);color:var(--bar-ink);border-radius:16px;padding:18px 22px;margin-top:22px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:var(--shadow)}
+.teacher .tt{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:12px;color:var(--bar-sub)}
+.teacher .tn{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:19px;margin-top:2px}
+.teacher .tp{direction:ltr;font-size:14px;color:var(--bar-sub);margin-top:4px;text-align:right}
+.teacher a.wa{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#04331a;
+  font-family:"Reem Kufi",Tahoma,sans-serif;font-size:15px;text-decoration:none;padding:10px 18px;border-radius:12px}
+.teacher a.wa:hover{filter:brightness(1.06)}
+.teacher a.wa:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:560px){
+  .wrap{padding:14px 12px 50px}
+  .topbar{flex-wrap:wrap}
+  .topbar h1{font-size:17px} h2.title{font-size:22px}
+  .card{padding:18px}
+  .zoom{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rail{display:flex;gap:6px;margin:0 0 20px;flex-wrap:wrap}
+.rail button{flex:1 1 0;min-width:84px;background:var(--card);border:1.5px solid var(--wire);
+  border-radius:12px;padding:9px 6px;cursor:pointer;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:12px;
+  color:var(--ink-soft);transition:.2s;display:flex;align-items:center;justify-content:center;gap:6px}
+.rail button .n{width:20px;height:20px;border-radius:50%;background:var(--paper);border:1.5px solid var(--wire);
+  display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0}
+.rail button.active{border-color:var(--teal);color:var(--teal-dark);background:var(--teal-soft)}
+.rail button.active .n{background:var(--teal);color:#fff;border-color:var(--teal)}
+.rail button.done .n{background:var(--green);color:#fff;border-color:var(--green)}
+.station{display:none;animation:fade .45s ease both}
+.station.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.navbtns{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
+.btn{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:15px;border:none;border-radius:12px;padding:12px 24px;cursor:pointer;transition:.15s;color:inherit}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn-main{background:var(--teal);color:#fff}
+.btn-main:hover:not(:disabled){background:var(--teal-dark)}
+.btn-ghost{background:var(--paper);color:var(--ink-soft);border:1.5px solid var(--wire)}
+.btn-sm{font-size:14px;padding:8px 16px}
+button:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.hero{text-align:center;padding:30px 22px}
+.hero h2{font-size:30px;margin-bottom:6px}
+.hook{background:var(--indigo-soft);border:1.5px solid var(--indigo);border-radius:14px;padding:16px 18px;margin:16px 0;text-align:right}
+.hook .hk-t{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--indigo);margin-bottom:4px}
+.hook .hk-q{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:20px;line-height:1.5}
+.hook .hk-q .en{font-family:"Tajawal",sans-serif;font-weight:700}
+.hook .hk-a{display:none;margin-top:10px;font-size:16px;animation:fade .35s ease both}
+.hook.open .hk-a{display:block}
+.hook .btn{margin-top:10px;background:var(--indigo);color:#fff}
+.hook.open .btn{display:none}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.types.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.types{grid-template-columns:1fr}.types.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ty{border:1.5px solid var(--wire);border-radius:14px;padding:14px;background:var(--paper);text-align:center}
+.ty .sym{font-size:30px;line-height:1.3}
+.ty .nm{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:16px}
+.ty .en{display:block;font-size:15px;font-weight:700;color:var(--teal-dark)}
+.ty .st{display:block;margin-top:4px;font-size:13px;color:var(--ink-soft)}
+.ty.alt{background:var(--coral-soft);border-color:var(--coral)}
+.ty.alt .en{color:var(--coral-dark)}
+.fb{margin-top:10px;background:var(--indigo-soft);color:var(--indigo);border-radius:12px;padding:12px 16px;font-size:15px;min-height:48px}
+.fb.good{background:var(--green-soft);color:var(--green)}
+.fb.bad{background:var(--red-soft);color:var(--red)}
+.fb b{font-family:"Reem Kufi",Tahoma,sans-serif}
+.tests{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.tst{background:var(--card);border:1.5px solid var(--wire);border-radius:14px;padding:12px 14px}
+.tst.shk{animation:shake .3s}
+.tst .qq{font-size:17px;margin-bottom:8px;line-height:1.9}
+.tst .qq .en{display:block;text-align:left}
+.qlab{display:block;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:13px;color:var(--ink-soft)}
+.bubble{background:var(--plum-soft);border-radius:14px 14px 14px 4px;padding:8px 14px;display:inline-block!important;font-style:italic}
+.tst .bs{display:flex;flex-wrap:wrap;gap:6px}
+.tst .bs button{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;border-radius:10px;padding:7px 14px;min-height:40px;cursor:pointer;border:1.5px solid var(--wire);background:var(--paper);color:var(--ink)}
+.tst .bs button.en{font-family:"Tajawal",sans-serif;font-weight:700;font-size:15px}
+.tst .bs button.right{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.tst .bs button.wrong{background:var(--red-soft);border-color:var(--red);color:var(--red)}
+.tst .bs button.ans{outline:2px dashed var(--green);outline-offset:1px}
+.tst.done .bs button{cursor:default}
+.gap{display:inline-block;min-width:64px;border-bottom:2px dashed var(--amber);color:var(--amber-dark);text-align:center;padding:0 4px;line-height:1.5}
+.gap.f{border-bottom:2px solid var(--green);color:var(--green);font-weight:700}
+.vd{display:none;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:15px;animation:fade .3s ease both;align-items:center;gap:10px;flex-wrap:wrap}
+.vd.yes{display:flex;background:var(--green-soft);color:var(--green)}
+.vd.not{display:flex;background:var(--red-soft);color:var(--red)}
+.vd .ar{flex:1 1 220px;color:var(--ink)}
+.score{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--ink-soft);margin-top:8px}
+.qblock{margin-top:16px}
+.qh{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:17px;color:var(--amber-dark);background:var(--amber-soft);border-radius:10px;padding:8px 14px;display:inline-block;margin-bottom:6px}
+.qtxt{font-size:16px;margin:4px 0}
+.line{display:block;border-bottom:1.5px dotted var(--wire);height:2em}
+.qmeta{display:flex;justify-content:space-between;align-items:center;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--ink-soft);margin-bottom:8px}
+.qtext{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:19px;margin:6px 0 16px;line-height:1.6}
+.qtext .en{font-family:"Tajawal",sans-serif;font-weight:700;display:block;text-align:left}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{text-align:right;background:var(--card);border:1.5px solid var(--wire);border-radius:12px;padding:13px 16px;
+  cursor:pointer;font-family:"Tajawal",Tahoma,sans-serif;font-size:15.5px;color:var(--ink);transition:.15s;display:flex;align-items:center;gap:10px;width:100%}
+.opt:hover:not(.locked){border-color:var(--teal)}
+.opt .mk{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--wire);flex-shrink:0;
+  display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-family:"Reem Kufi",Tahoma,sans-serif;color:var(--ink-soft)}
+.opt.correct{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.opt.correct .mk{background:var(--green);border-color:var(--green);color:#fff}
+.opt.wrong{background:var(--red-soft);border-color:var(--red);color:var(--red)}
+.opt.wrong .mk{background:var(--red);border-color:var(--red);color:#fff}
+.opt.locked{cursor:default}
+.explain{margin-top:14px;background:var(--indigo-soft);color:var(--indigo);border-radius:12px;padding:12px 16px;font-size:14px;display:none}
+.explain.show{display:block;animation:fade .3s ease both}
+.result{text-align:center;padding:20px 10px}
+.scorebig{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:52px;color:var(--teal);line-height:1}
+.progress-quiz{height:8px;background:var(--paper);border-radius:99px;overflow:hidden;margin:4px 0 14px;border:1px solid var(--wire)}
+.progress-quiz i{display:block;height:100%;background:var(--teal);width:0;transition:.3s}
+/* English additions */
+.say{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--indigo);background:var(--indigo-soft);color:var(--indigo);
+  cursor:pointer;font-size:18px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:0;vertical-align:middle}
+.say.sm{width:36px;height:36px;font-size:15px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;margin:14px 0;text-align:right}
+.chip{display:flex;align-items:center;gap:10px;background:var(--paper);border:1.5px solid var(--wire);border-radius:12px;padding:8px 10px}
+.chip .en{display:block;font-weight:700;text-align:left}
+.chip small{display:block;color:var(--ink-soft);font-size:13.5px}
+.chip>div{flex:1}
+.fbar{display:flex;justify-content:flex-start;margin-top:8px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:10px 0}
+.fc{position:relative}
+.fc-card{width:100%;min-height:124px;border:1.5px solid var(--wire);border-radius:14px;background:var(--card);cursor:pointer;
+  padding:16px 10px 12px;color:var(--ink);font-family:inherit;text-align:center;display:block}
+.fc-f,.fc-b{display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;min-height:92px}
+.fc-b{display:none}
+.fc.flip .fc-f{display:none}
+.fc.flip .fc-b{display:flex}
+.fc.flip .fc-card{background:var(--teal-soft);border-color:var(--teal);animation:fade .3s ease both}
+.fc-w{font-size:19px;font-weight:700;color:var(--teal-dark);line-height:1.3}
+.fc-p{font-size:13.5px;color:var(--ink-soft)}
+.fc-h{font-size:11.5px;color:var(--amber-dark);font-family:"Reem Kufi",Tahoma,sans-serif}
+.fc-m{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:16px;color:var(--teal-dark);line-height:1.5}
+.fc-x{font-size:13px;color:var(--ink-soft);line-height:1.5}
+.fc .say{position:absolute;top:6px;left:6px}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin-top:10px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mcol h4{margin:0;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--ink-soft);text-align:center;font-weight:500}
+.mb{min-height:48px;border:1.5px solid var(--wire);border-radius:12px;background:var(--card);cursor:pointer;font-family:"Tajawal",sans-serif;
+  font-size:15.5px;color:var(--ink);padding:8px 10px;display:flex;align-items:center;justify-content:center;gap:8px;transition:.15s}
+.mb.en{font-weight:700}
+.mb.sel{background:var(--amber-soft);border-color:var(--amber);border-width:2.5px}
+.mb.ok{background:var(--green-soft);border-color:var(--green);color:var(--green);cursor:default}
+.mb.no{background:var(--red-soft);border-color:var(--red);animation:shake .3s}
+.nb{width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-family:"Reem Kufi",Tahoma,sans-serif}
+.rbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.rd{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--wire)}
+.rd-b{flex:1}
+.rd-t{font-size:17.5px;line-height:1.8;text-align:left;cursor:pointer}
+.rd-t b{color:var(--teal-dark)}
+.rd .ar{display:none;color:var(--coral-dark);font-size:15.5px;margin-top:4px;animation:fade .3s ease both}
+.rd.open .ar{display:block}
+.tr{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:12.5px;border:1.5px solid var(--coral);color:var(--coral-dark);background:var(--coral-soft);
+  border-radius:999px;padding:4px 12px;cursor:pointer;flex-shrink:0;min-height:34px}
+.rv{display:flex;gap:12px;background:var(--card);border:1.5px solid var(--wire);border-radius:14px;padding:12px 14px;margin-top:10px}
+.rv-n{width:28px;height:28px;border-radius:50%;background:var(--amber-soft);color:var(--amber-dark);display:inline-flex;align-items:center;justify-content:center;
+  font-family:"Reem Kufi",Tahoma,sans-serif;flex-shrink:0}
+.rv-b{flex:1;min-width:0}
+.rv-q{font-size:16.5px;text-align:left;line-height:1.8}
+.hl{display:inline-block;font-family:Georgia,"Times New Roman",serif;font-weight:700;background:var(--paper);border:1px solid var(--wire);border-radius:6px;padding:2px 10px;margin-bottom:4px}
+.hchip{display:inline-block;font-size:13px;border:1px dashed var(--plum);color:var(--plum);border-radius:999px;padding:1px 10px;margin:4px 0}
+.rv-a{display:none;margin-top:8px;background:var(--green-soft);border-radius:10px;padding:10px 12px;animation:fade .3s ease both}
+.rv.open .rv-a{display:block}
+.rv.open .rv-b>.btn{display:none}
+.rv-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--green);font-size:16.5px}
+.rv-a .ar{color:var(--ink);font-size:15px;margin-top:4px}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+@media (max-width:560px){.cmp{grid-template-columns:1fr}}
+.cmp .c{border-radius:14px;padding:14px 16px;border:1.5px solid}
+.cmp .c.mk{background:var(--teal-soft);border-color:var(--teal)}
+.cmp .c.dk{background:var(--amber-soft);border-color:var(--amber)}
+.cmp .c h4{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:24px;margin:0 0 4px}
+.cmp .c.mk h4{color:var(--teal-dark)} .cmp .c.dk h4{color:var(--amber-dark)}
+.cmp ul{margin:6px 0 0;padding-inline-start:20px}
+.rule{border:1.5px solid var(--wire);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--paper)}
+.rule .rh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rule .rh .en{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:24px;color:var(--teal-dark)}
+.rule .ra{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:18px;color:var(--coral-dark)}
+.rule .ru{color:var(--ink-soft);font-size:15px;margin-top:2px}
+.ba{margin-top:10px;background:var(--card);border-radius:10px;padding:10px 12px;border:1px solid var(--wire)}
+.ba .b4{color:var(--ink-soft);font-size:15px;text-align:left}
+.ba .arrow{text-align:center;color:var(--amber);font-size:14px}
+.ba .af{display:flex;gap:10px;align-items:center;justify-content:flex-end}
+.ba .af .en{font-size:16.5px;text-align:left}
+.ba .af b{color:var(--coral-dark)}
+.ba .tra{font-size:14px;color:var(--ink-soft);margin-top:4px}
+.lnav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:18px}
+.lnav a{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--teal-dark);background:var(--card);border:1.5px solid var(--wire);
+  border-radius:12px;padding:10px 16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--teal)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,30px);opacity:0;pointer-events:none;background:var(--bar);color:#fff;
+  border-radius:12px;padding:12px 18px;font-size:15px;box-shadow:var(--shadow);transition:.3s;max-width:92vw;z-index:9;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* hub */
+.lessons{display:grid;gap:12px;margin-top:14px}
+.ls{display:flex;gap:14px;align-items:center;background:var(--card);border:1.5px solid var(--wire);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:.15s}
+.ls:hover{border-color:var(--teal);transform:translateY(-2px)}
+.ls .num{width:46px;height:46px;border-radius:14px;background:var(--teal);color:#fff;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:20px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.ls h3{font-size:18px}
+.ls p{margin:2px 0 0;color:var(--ink-soft);font-size:14.5px}
+.ls .go{margin-inline-start:auto;font-size:22px;color:var(--teal)}
+.steps{margin:8px 0 0;padding-inline-start:22px}
+.steps li{margin:4px 0}
+
+.wt{width:100%;border-collapse:collapse;direction:ltr;margin:12px 0;font-size:16px;background:var(--card)}
+.wt th{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:600;background:var(--teal-soft);color:var(--teal-dark);padding:8px;border:1px solid var(--wire)}
+.wt td{padding:8px;border:1px solid var(--wire);text-align:center}
+.wt td small{display:block;color:var(--ink-soft);font-size:12.5px;direction:rtl}
+.wt .q{color:var(--amber-dark);font-weight:700}
+.wt .a{display:none;color:var(--green);font-weight:700}
+.wt.show .q{display:none}.wt.show .a{display:inline}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+@media (max-width:560px){.form{grid-template-columns:1fr}}
+.fld.full{grid-column:1/-1}
+.fld label{display:block;font-family:"Reem Kufi",Tahoma,sans-serif;font-size:14px;color:var(--ink-soft);margin-bottom:3px}
+.fld input,.fld textarea{width:100%;font:16px "Tajawal",sans-serif;padding:10px 12px;border:1.5px solid var(--wire);border-radius:10px;background:var(--card);color:var(--ink);direction:ltr;text-align:left}
+.fld textarea{min-height:120px;resize:vertical;line-height:1.6}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--teal)}
+.paper{background:#fffdf7;color:#1d2433;border:1px solid var(--wire);border-radius:8px;padding:18px 20px;direction:ltr;text-align:left;
+  font-family:Georgia,"Times New Roman",serif;box-shadow:var(--shadow);margin-top:12px;line-height:1.7;font-size:15.5px}
+.paper h4{text-align:center;margin:0 0 12px;font-size:15px;letter-spacing:.3px}
+.paper .row{border-bottom:1px dotted #b9b2a2;padding:5px 0;display:flex;gap:8px;flex-wrap:wrap}
+.paper .row b{min-width:150px}
+.paper .ph{color:#9b9384;font-style:italic}
+.paper p{margin:8px 0}
+.ad{background:var(--plum-soft);border:1.5px solid var(--plum);border-radius:14px;padding:14px 16px;margin:12px 0}
+.ad .en{display:block;text-align:left;font-size:16.5px;line-height:1.8}
+.ad .ar{color:var(--ink-soft);font-size:14.5px;margin-top:8px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+</style></head><body>
+<div class="wrap">
+  <div class="topbar">
+    <div>
+      <h1 class="k">Word families · الحصة الثانية</h1>
+      <div class="sub">English for Palestine · الصف الحادي عشر · الوحدة الرابعة · فعل · اسم · صفة</div>
+    </div>
+    <div class="tb-r">
+      <a class="off" href="index.html">🏠 الفهرس</a>
+      <button class="off" id="offBtn" type="button">📥 حفظ بدون نت</button>
+      <button class="zoom" id="zoomBtn" type="button" onclick="toggleZoom()">🔍 وضع العرض</button>
+      <span class="badge">درس تفاعلي</span>
+    </div>
+  </div>
+
+  <nav class="rail" id="rail" aria-label="محطات الحصة"></nav>
+
+  <section class="station on" id="s0">
+    <div class="card hero">
+<span class="eyebrow">الحصة الثانية · Word families</span>
+<h2 class="k">كلمة واحدة…<br>ثلاثة أشكال</h2>
+<p class="lead">في النص: <span class="en">the constant <b>demands</b></span> و <span class="en">tourists are becoming more <b>demanding</b></span></p>
+<div class="hook" id="k0"><div class="hk-t">🙋 سؤال للصف</div><div class="hk-q">ما الفرق بين <span class="en">demand</span> و <span class="en">demanding</span>؟</div><button class="btn btn-sm" onclick="openHook(0)">اكشف ‹</button><div class="hk-a"><span class="en"><b>demand</b></span> فعل (يطلب) أو اسم (طلب)، و <span class="en"><b>demanding</b></span> صفة (كثير الطلبات). الكلمة نفسها تتغيّر حسب موقعها في الجملة، وهذا درس اليوم.</div></div>
+<div class="navbtns" style="justify-content:center"><button class="btn btn-main" onclick="go(1)">لنبدأ ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s1">
+    <div class="card">
+<span class="eyebrow">١ · جدول الكتاب (Activity 3)</span>
+<h2 class="title k">فعل · اسم · صفة</h2>
+<p class="lead">الكلمات في الجدول تتغيّر بالطريقة نفسها. لاحظ نهايات الكلمات:</p>
+<div class="cmp">
+ <div class="c mk"><h4>اسم <span class="en">(noun)</span></h4>أحياناً مثل الفعل نفسه: <span class="en">demand, challenge, surprise</span><br>وأحياناً ينتهي بـ <span class="en"><b>-sion</b></span>: <span class="en">conclusion, decision, provision</span></div>
+ <div class="c dk"><h4>صفة <span class="en">(adjective)</span></h4>تنتهي بـ <span class="en"><b>-ing</b></span>: <span class="en">demanding, challenging, surprising, concluding, deciding</span></div>
+</div>
+<div class="hint">✦ انتبه: <span class="en">provide</span> ليس لها صفة (كما يقول الكتاب).</div>
+<h3 class="sec k">📋 الجدول (فكّر في الفراغات ثم اكشف)</h3>
+<div class="dia" style="overflow-x:auto"><table class="wt" id="wt"><tr><th>VERB<br><small>فعل</small></th><th>NOUN<br><small>اسم</small></th><th>ADJECTIVE<br><small>صفة</small></th></tr><tr><td><b>demand</b><small>يطلب</small></td><td>demand<small>طلب</small></td><td>demanding<small>كثير الطلبات</small></td></tr><tr><td><b>challenge</b><small>يتحدّى</small></td><td><span class="q">?</span><span class="a">challenge</span><small>تحدٍّ</small></td><td>challenging<small>صعب ومليء بالتحدّيات</small></td></tr><tr><td><b>surprise</b><small>يفاجئ</small></td><td><span class="q">?</span><span class="a">surprise</span><small>مفاجأة</small></td><td><span class="q">?</span><span class="a">surprising</span><small>مفاجئ</small></td></tr><tr><td><b>conclude</b><small>يختم / يستنتج</small></td><td>conclusion<small>خاتمة / استنتاج</small></td><td>concluding<small>ختامي</small></td></tr><tr><td><b>decide</b><small>يقرّر</small></td><td><span class="q">?</span><span class="a">decision</span><small>قرار</small></td><td>deciding<small>حاسم</small></td></tr><tr><td><b>provide</b><small>يوفّر / يقدّم</small></td><td><span class="q">?</span><span class="a">provision</span><small>توفير / تقديم</small></td><td>—<small>لا توجد صفة</small></td></tr></table></div>
+<button class="btn btn-ghost btn-sm" type="button" onclick="document.getElementById('wt').classList.toggle('show')">👁 اكشف / أخفِ الإجابات</button>
+<h3 class="sec k">🔊 استمع للعائلات</h3><div data-flash="fam"></div>
+<div class="navbtns"><button class="btn btn-ghost" onclick="go(0)">›</button><button class="btn btn-main" onclick="go(2)">التالي: أكمل الجدول ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s2">
+    <div class="card">
+<span class="eyebrow">٢ · تدريب على الجدول</span>
+<h2 class="title k">اختر الشكل الصحيح</h2>
+<div data-pick="tbl"></div>
+<div class="navbtns"><button class="btn btn-ghost" onclick="go(1)">›</button><button class="btn btn-main" onclick="go(3)">التالي: تمرين الكتاب ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s3">
+    <div class="card">
+<span class="eyebrow">٣ · تمرين الكتاب (Activity 4)</span>
+<h2 class="title k">أكمل الجمل بكلمات من الجدول</h2>
+<p class="lead">فكّر أولاً: هل الفراغ يحتاج <b>اسماً</b> أم <b>صفة</b>؟</p>
+<div data-pick="a4"></div>
+<div class="navbtns"><button class="btn btn-ghost" onclick="go(2)">›</button><button class="btn btn-main" onclick="go(4)">التالي: تدريب إضافي ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s4">
+    <div class="card">
+<span class="eyebrow">٤ · من التقييم الذاتي</span>
+<h2 class="title k">أكمل بالشكل الصحيح للكلمة بين القوسين</h2>
+<div data-pick="sa"></div>
+<div class="navbtns"><button class="btn btn-ghost" onclick="go(3)">›</button><button class="btn btn-main" onclick="go(5)">التالي: أسئلة الحصة ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s5">
+    <div class="card">
+<span class="eyebrow">📝 أسئلة الحصة</span>
+<h2 class="title k">أجب في دفترك</h2>
+<div class="qblock"><div class="qh">السؤال الأول</div><div class="qtxt">أكمل الجدول في دفترك (فعل · اسم · صفة) للكلمات: <span class="en">challenge – surprise – decide – provide</span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span></div></div>
+<div class="qblock"><div class="qh">السؤال الثاني</div><div class="qtxt">اكتب جملة بكل كلمة: <span class="en">decision – surprising – demanding</span><span class="line"></span><span class="line"></span><span class="line"></span></div></div>
+
+<div class="navbtns"><button class="btn btn-ghost" onclick="go(4)">›</button><button class="btn btn-main" onclick="go(6)">التقويم ‹</button></div>
+    </div>
+  </section>
+
+  <section class="station" id="s6">
+    <div class="card">
+<span class="eyebrow">التقويم · اختيار من متعدد</span>
+<h2 class="title k">اختبر فهمك</h2>
+<div class="progress-quiz"><i id="qbar"></i></div>
+<div id="qwrap"></div>
+
+    </div>
+  </section>
+  <div class="lnav"><a href="lesson1.html">› الحصة الأولى</a><a href="index.html">🏠 فهرس الوحدة</a><a href="lesson3.html">الحصة الثالثة: prefer و would rather ‹</a></div>
+
+  <div class="teacher">
+    <div>
+      <div class="tt">إعداد الأستاذ</div>
+      <div class="tn">رامي فتحي فلفل</div>
+      <div class="tp">هاتف / واتساب: +972&nbsp;59&nbsp;788&nbsp;0216</div>
+    </div>
+    <a class="wa" href="https://wa.me/972597880216" target="_blank" rel="noopener">💬 تواصل عبر واتساب</a>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+var CACHE='g11-english-u4-v1', FILES=["./", "index.html", "lesson1.html", "lesson2.html", "lesson3.html", "lesson4.html", "lesson5.html"];
+function toAr(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d]})}
+function at(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function strip(s){return String(s).replace(/<[^>]+>/g,'')}
+function toast(m){var t=document.getElementById('toast');t.innerHTML=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('show')},6000)}
+function toggleZoom(){var on=document.body.classList.toggle('big');var z=document.getElementById('zoomBtn');if(z)z.textContent=on?'↩ الحجم العادي':'🔍 وضع العرض'}
+function openHook(n){document.getElementById('k'+n).classList.add('open')}
+/* ---- speech ---- */
+var VOICE=null;
+function pickVoice(){try{var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});
+  VOICE=vs.filter(function(v){return /GB/i.test(v.lang)})[0]||vs.filter(function(v){return /US/i.test(v.lang)})[0]||vs[0]||null}catch(e){}}
+if('speechSynthesis' in window){pickVoice();try{speechSynthesis.onvoiceschanged=pickVoice}catch(e){}}
+function say(t){
+  if(!('speechSynthesis' in window)){toast('🔇 جهازك لا يدعم النطق الصوتي في هذا المتصفح.');return}
+  try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(strip(t).replace(/…/g,', '));u.lang='en-GB';u.rate=.85;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u)}catch(e){}
+}
+function hush(){try{speechSynthesis.cancel()}catch(e){}}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.say');if(b&&b.dataset.t){e.stopPropagation();say(b.dataset.t)}});
+/* ---- offline ---- */
+(function(){
+  var OFF=document.getElementById('offBtn');if(!OFF)return;
+  var FONT=(document.querySelector('link[href*="fonts.googleapis.com/css"]')||{}).href;
+  function ok(){OFF.textContent='✔ محفوظ بدون نت';OFF.classList.add('ok')}
+  try{if('caches' in window)caches.has(CACHE).then(function(h){if(h){ok();if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){})}})}catch(e){}
+  OFF.onclick=function(){
+    if(location.protocol!=='https:'&&location.hostname!=='localhost'){toast('⚠ زر الحفظ يعمل عندما تفتح الصفحة من رابط الموقع (https).');return}
+    if(!('serviceWorker' in navigator)||!('caches' in window)){toast('⚠ هذا المتصفح لا يدعم الحفظ بدون نت. جرّب متصفح Chrome.');return}
+    OFF.textContent='⏳ جاري الحفظ…';
+    navigator.serviceWorker.register('sw.js').then(function(){return caches.open(CACHE)}).then(function(c){
+      return c.addAll(FILES).then(function(){
+        if(!FONT)return;
+        return fetch(FONT).then(function(r){var r2=r.clone();return r.text().then(function(css){
+          c.put(FONT,r2);
+          var u=css.match(/url\([^)]+\)/g)||[];
+          return Promise.all(u.map(function(x){var url=x.slice(4,-1).replace(/["']/g,'');return fetch(url).then(function(res){return c.put(url,res)}).catch(function(){})}));
+        })}).catch(function(){});
+      });
+    }).then(function(){ok();toast('✔ تم حفظ كل حصص الوحدة على جهازك. افتح الرابط نفسه لاحقاً حتى بدون إنترنت.')})
+    .catch(function(){OFF.textContent='📥 حفظ بدون نت';toast('✖ لم يكتمل الحفظ. تأكّد من وجود الإنترنت ثم حاول مرة أخرى.')});
+  };
+})();
+
+var L={"stations": ["البداية", "الجدول", "أكمل الجدول", "تمرين الكتاب", "تدريب إضافي", "الأسئلة", "التقويم"], "quizSt": 6, "flash": {"fam": [["demand · demand · demanding", "ديماند · ديماندِنغ", "يطلب · طلب · كثير الطلبات"], ["challenge · challenge · challenging", "تشالِنج · تشالِنجِنغ", "يتحدّى · تحدٍّ · مليء بالتحدّيات"], ["surprise · surprise · surprising", "سَربرايز · سَربرايزِنغ", "يفاجئ · مفاجأة · مفاجئ"], ["conclude · conclusion · concluding", "كَنكلود · كَنكلوجَن", "يختم · خاتمة · ختامي"], ["decide · decision · deciding", "دِسايد · دِسيجَن · دِسايدِنغ", "يقرّر · قرار · حاسم"], ["provide · provision", "بروفايد · بروفيجَن", "يوفّر · توفير"]]}, "pick": {"tbl": [{"q": "challenge → noun: ___", "o": ["challenge", "challenging", "challengion"], "a": 0, "ar": "الاسم من challenge هو challenge نفسها (تحدٍّ)."}, {"q": "surprise → adjective: ___", "o": ["surprised", "surprising", "surprision"], "a": 1, "ar": "الصفة: surprising (مفاجئ)."}, {"q": "decide → noun: ___", "o": ["deciding", "decision", "decide"], "a": 1, "ar": "الاسم: decision (قرار)."}, {"q": "conclude → noun: ___", "o": ["conclusion", "concluding", "concluded"], "a": 0, "ar": "الاسم: conclusion (خاتمة)."}, {"q": "provide → noun: ___", "o": ["providing", "provision", "provided"], "a": 1, "ar": "الاسم: provision (توفير). ولا توجد صفة من provide."}, {"q": "decide → adjective: ___", "o": ["decision", "deciding", "decisive"], "a": 1, "ar": "الصفة في جدول الكتاب: deciding (حاسم)."}], "a4": [{"lab": "١", "q": "This situation is very ___. There are a lot of problems we need to solve.", "o": ["challenging", "challenge", "conclusion"], "a": 0, "ar": "هذا الوضع صعب ومليء بالتحدّيات. هناك الكثير من المشاكل التي يجب حلّها."}, {"lab": "٢", "q": "I don’t want to argue about it. This is my final ___.", "o": ["deciding", "decision", "demand"], "a": 1, "ar": "لا أريد الجدال في الأمر. هذا قراري النهائي."}, {"lab": "٣", "q": "I find it ___ that he doesn’t enjoy working as a guide.", "o": ["surprise", "surprising", "demanding"], "a": 1, "ar": "أجد من المفاجئ أنه لا يستمتع بالعمل كمرشد."}, {"lab": "٤", "q": "The ___ part of the essay summarised the main points.", "o": ["conclusion", "concluding", "provision"], "a": 1, "ar": "الجزء الختامي من المقال لخّص النقاط الرئيسية."}, {"lab": "٥", "q": "Young children can be very ___. They always seem to want something.", "o": ["demanding", "demand", "challenge"], "a": 0, "ar": "الأطفال الصغار قد يكونون كثيري الطلبات. يبدو أنهم يريدون شيئاً دائماً."}, {"lab": "٦", "q": "This organisation has responsibility for the ___ of basic food to those who need it.", "o": ["provide", "provision", "decision"], "a": 1, "ar": "هذه المنظمة مسؤولة عن توفير الغذاء الأساسي لمن يحتاجه."}, {"lab": "٧", "q": "Each team has won twice, so this is the last and ___ match.", "o": ["decision", "deciding", "surprise"], "a": 1, "ar": "فاز كل فريق مرتين، لذلك هذه هي المباراة الأخيرة والحاسمة."}, {"lab": "٨", "q": "In this period of hot dry weather, the ___ for bottled water has increased.", "o": ["demanding", "demand", "challenging"], "a": 1, "ar": "في فترة الطقس الحار الجاف هذه، زاد الطلب على المياه المعبّأة."}], "sa": [{"lab": "١ (challenge)", "q": "This has been a ___ time for us all.", "o": ["challenge", "challenging"], "a": 1, "ar": "كانت هذه فترة صعبة علينا جميعاً."}, {"lab": "٢ (surprise)", "q": "Close your eyes. I’ve got a ___ for you.", "o": ["surprise", "surprising"], "a": 0, "ar": "أغمض عينيك. عندي مفاجأة لك."}, {"lab": "٣ (decide)", "q": "I have to make a difficult ___.", "o": ["deciding", "decision"], "a": 1, "ar": "عليّ أن أتّخذ قراراً صعباً."}, {"lab": "٤ (provide)", "q": "This booklet ___ useful information about local services.", "o": ["provision", "provides"], "a": 1, "ar": "هذا الكتيّب يقدّم معلومات مفيدة عن الخدمات المحلية."}, {"lab": "٥ (conclude)", "q": "Make sure to summarise your points in your ___ paragraph.", "o": ["concluding", "conclusion"], "a": 0, "ar": "تأكّد من تلخيص نقاطك في الفقرة الختامية."}]}, "quiz": [{"q": "الاسم من <span class=\"en\">decide</span>:", "o": ["deciding", "decision", "decided", "decide"], "a": 1, "e": "decide → decision (قرار)."}, {"q": "<span class=\"en\">Young children can be very ___.</span>", "o": ["demand", "demanding", "demands", "demanded"], "a": 1, "e": "بعد very نحتاج صفة: demanding."}, {"q": "أيّ كلمة <b>ليس لها صفة</b> في جدول الكتاب؟", "o": ["surprise", "conclude", "provide", "challenge"], "a": 2, "e": "provide → provision، ولا توجد صفة."}, {"q": "<span class=\"en\">The ___ part of the essay summarised the main points.</span>", "o": ["conclusion", "concluding", "conclude", "concluded"], "a": 1, "e": "قبل الاسم part نحتاج صفة: concluding (ختامي)."}, {"q": "معنى <span class=\"en\">challenging</span>:", "o": ["مفاجئ", "صعب ومليء بالتحدّيات", "حاسم", "ختامي"], "a": 1, "e": "challenging = صعب ومليء بالتحدّيات."}], "next": ["lesson3.html", "الحصة الثالثة: prefer و would rather"]};
+var cur=0, visited={0:true}, rail=document.getElementById('rail');
+L.stations.forEach(function(t,i){
+  var b=document.createElement('button');
+  b.innerHTML='<span class="n">'+toAr(i+1)+'</span>'+t;
+  b.onclick=function(){go(i)}; rail.appendChild(b);
+});
+function go(i){
+  hush();
+  document.getElementById('s'+cur).classList.remove('on');
+  cur=i; visited[i]=true;
+  document.getElementById('s'+i).classList.add('on');
+  updRail(); window.scrollTo({top:0,behavior:'smooth'});
+  if(i===L.quizSt && !quizStarted) startQuiz();
+}
+function updRail(){[].forEach.call(rail.children,function(b,i){
+  b.classList.toggle('active',i===cur); b.classList.toggle('done',!!visited[i] && i!==cur);});}
+updRail();
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+
+/* ---------- flashcards ---------- */
+function buildFlash(box){
+  var set=L.flash[box.dataset.flash];
+  box.innerHTML='<div class="fbar"><button class="btn btn-ghost btn-sm" type="button" data-flipall>👁 أظهر / أخفِ كل المعاني</button></div><div class="fgrid">'+
+  set.map(function(w){return '<div class="fc"><button class="fc-card" type="button"><span class="fc-f"><span class="en fc-w">'+w[0]+'</span><span class="fc-p">'+w[1]+'</span><span class="fc-h">اضغط لترى المعنى</span></span>'+
+    '<span class="fc-b"><span class="fc-m">'+w[2]+'</span>'+(w[3]?'<span class="en fc-x">'+w[3]+'</span>':'')+'</span></button>'+
+    '<button class="say sm" type="button" data-t="'+at(w[3]?w[0]+'. '+w[3]:w[0])+'" aria-label="استمع">🔊</button></div>'}).join('')+'</div>';
+  box.querySelector('[data-flipall]').onclick=function(){var cs=box.querySelectorAll('.fc');var any=[].some.call(cs,function(c){return !c.classList.contains('flip')});[].forEach.call(cs,function(c){c.classList.toggle('flip',any)})};
+  [].forEach.call(box.querySelectorAll('.fc-card'),function(b){b.onclick=function(){b.parentNode.classList.toggle('flip')}});
+}
+/* ---------- matching game ---------- */
+function buildMatch(box){
+  var P=L.match[box.dataset.match], order=shuffle(P.map(function(p,i){return i})), sel=null, done=0;
+  box.innerHTML='<div class="mgrid"><div class="mcol"><h4>English</h4>'+P.map(function(p,i){return '<button class="mb en" type="button" data-i="'+i+'" data-s="e">'+p[0]+'</button>'}).join('')+
+    '</div><div class="mcol"><h4>المعنى</h4>'+order.map(function(i){return '<button class="mb" type="button" data-i="'+i+'" data-s="a">'+P[i][1]+'</button>'}).join('')+'</div></div>'+
+    '<div class="fb">اضغط كلمة إنجليزية ثم اضغط معناها.</div><div style="margin-top:8px"><button class="btn btn-ghost btn-sm" type="button" data-reset>↺ أعد اللعبة</button></div>';
+  var fb=box.querySelector('.fb');
+  [].forEach.call(box.querySelectorAll('.mb'),function(b){b.onclick=function(){
+    if(b.classList.contains('ok'))return;
+    if(b.dataset.s==='e'){if(sel)sel.classList.remove('sel');sel=b;b.classList.add('sel');say(P[+b.dataset.i][0]);fb.className='fb';fb.innerHTML='اخترت <b class="en">'+P[+b.dataset.i][0]+'</b>. الآن اختر معناها.';return}
+    if(!sel){fb.className='fb';fb.textContent='اختر الكلمة الإنجليزية أولاً.';return}
+    if(sel.dataset.i===b.dataset.i){done++;[sel,b].forEach(function(x){x.classList.remove('sel');x.classList.add('ok');x.insertAdjacentHTML('afterbegin','<span class="nb">'+toAr(done)+'</span>')});sel=null;
+      fb.className='fb good';fb.innerHTML=done===P.length?'🎉 <b>أحسنت!</b> طابقت كل الكلمات بمعانيها.':'✔ صحيح! تابع…'}
+    else{b.classList.add('no');setTimeout(function(){b.classList.remove('no')},500);fb.className='fb bad';fb.innerHTML='✖ هذا ليس معنى <b class="en">'+P[+sel.dataset.i][0]+'</b>. حاول مرة أخرى.'}
+  }});
+  box.querySelector('[data-reset]').onclick=function(){buildMatch(box)};
+}
+/* ---------- choose-the-answer exercises ---------- */
+function gapify(q){return q.replace(/\{1\}|\{2\}|___/g,function(m){return '<span class="gap" data-g="'+(m==='{2}'?2:1)+'">&nbsp;</span>'})}
+function buildPick(box){
+  var I=L.pick[box.dataset.pick], ok=0, dn=0;
+  box.innerHTML='<div class="tests">'+I.map(function(it,i){
+    var q=it.bubble?'<span class="en bubble">'+it.q+'</span>':'<span class="en">'+gapify(it.q)+'</span>';
+    return '<div class="tst" data-i="'+i+'"><div class="qq">'+(it.lab?'<span class="qlab">'+it.lab+'</span>':'')+q+'</div><div class="bs">'+
+      it.o.map(function(o,k){return '<button type="button" data-k="'+k+'"'+(/^[\x00-\x7F…’‘]+$/.test(o)?' class="en"':'')+'>'+o+'</button>'}).join('')+'</div><div class="vd"></div></div>'}).join('')+'</div><div class="score"></div>';
+  var sc=box.querySelector('.score');
+  function up(){sc.textContent='أنهيت '+toAr(dn)+' من '+toAr(I.length)+' · إجابات صحيحة: '+toAr(ok)}
+  up();
+  [].forEach.call(box.querySelectorAll('.tst'),function(t){
+    var it=I[+t.dataset.i], bs=t.querySelectorAll('.bs button');
+    [].forEach.call(bs,function(b){b.onclick=function(){
+      if(t.classList.contains('done'))return; t.classList.add('done');
+      var k=+b.dataset.k, right=k===it.a;
+      if(right){b.classList.add('right');ok++}else{b.classList.add('wrong');bs[it.a].classList.add('ans');t.classList.add('shk')}
+      dn++;up();
+      var fill=(it.f||it.o)[it.a].split(' … '), gaps=t.querySelectorAll('.gap'), atStart=/^(\{1\}|___)/.test(it.q);
+      [].forEach.call(gaps,function(g,gi){var s=fill[+g.dataset.g-1]||fill[0];if(gi===0&&atStart)s=s.charAt(0).toUpperCase()+s.slice(1);g.textContent=s;g.classList.add('f')});
+      var full=t.querySelector('.qq .en').textContent, vd=t.querySelector('.vd');
+      vd.className='vd '+(right?'yes':'not');
+      vd.innerHTML='<span>'+(right?'✔ صحيح!':'✖ الصحيح: <b class="en">'+it.o[it.a]+'</b>')+'</span>'+(it.ar?'<span class="ar">'+it.ar+'</span>':'')+'<button class="say sm" type="button" data-t="'+at(full)+'" aria-label="استمع">🔊</button>';
+    }});
+  });
+}
+/* ---------- write-then-reveal exercises ---------- */
+function buildReveal(box){
+  var I=L.reveal[box.dataset.reveal];
+  box.innerHTML=I.map(function(it,i){return '<div class="rv"><div class="rv-n">'+toAr(i+1)+'</div><div class="rv-b"><div class="en rv-q">'+it.q+'</div>'+
+    (it.h?'<span class="hchip en">'+it.h+'</span>':'')+'<span class="line"></span><button class="btn btn-ghost btn-sm" type="button">👁 اكشف الإجابة</button>'+
+    '<div class="rv-a"><div class="rv-row"><button class="say sm" type="button" data-t="'+at(it.a)+'" aria-label="استمع">🔊</button><b class="en">'+it.a+'</b></div><div class="ar">'+it.ar+'</div></div></div></div>'}).join('');
+  [].forEach.call(box.querySelectorAll('.rv'),function(r){r.querySelector('.rv-b>.btn').onclick=function(){r.classList.add('open')}});
+}
+/* ---------- reading text ---------- */
+function buildRead(box){
+  var C=L.read[box.dataset.read];
+  box.innerHTML='<div class="rbar"><button class="btn btn-main btn-sm" type="button" data-all>🔊 استمع للنص كاملاً</button><button class="btn btn-ghost btn-sm" type="button" data-stop>⏹ إيقاف</button><button class="btn btn-ghost btn-sm" type="button" data-tr>🌐 كل الترجمات</button></div>'+
+    C.map(function(c){return '<div class="rd"><button class="say sm" type="button" data-t="'+at(strip(c[0]))+'" aria-label="استمع">🔊</button><div class="rd-b"><div class="en rd-t">'+c[0]+'</div><div class="ar">'+c[1]+'</div></div><button class="tr" type="button">ترجمة</button></div>'}).join('');
+  box.querySelector('[data-all]').onclick=function(){say(C.map(function(c){return strip(c[0])}).join(' '))};
+  box.querySelector('[data-stop]').onclick=hush;
+  box.querySelector('[data-tr]').onclick=function(){var rs=box.querySelectorAll('.rd'),any=[].some.call(rs,function(r){return !r.classList.contains('open')});[].forEach.call(rs,function(r){r.classList.toggle('open',any)})};
+  [].forEach.call(box.querySelectorAll('.rd'),function(r){r.querySelector('.tr').onclick=r.querySelector('.rd-t').onclick=function(){r.classList.toggle('open')}});
+}
+[].forEach.call(document.querySelectorAll('[data-flash]'),buildFlash);
+[].forEach.call(document.querySelectorAll('[data-match]'),buildMatch);
+[].forEach.call(document.querySelectorAll('[data-pick]'),buildPick);
+[].forEach.call(document.querySelectorAll('[data-reveal]'),buildReveal);
+[].forEach.call(document.querySelectorAll('[data-read]'),buildRead);
+
+/* ---------- quiz ---------- */
+var QUIZ=L.quiz, quizStarted=false, qi=0, score=0, answered=false;
+function startQuiz(){quizStarted=true;qi=0;score=0;renderQ()}
+function renderQ(){
+  answered=false;
+  document.getElementById('qbar').style.width=(qi/QUIZ.length*100)+'%';
+  if(qi>=QUIZ.length) return renderResult();
+  var Q=QUIZ[qi], marks=["أ","ب","ج","د"];
+  var h='<div class="qmeta"><span>السؤال '+toAr(qi+1)+' من '+toAr(QUIZ.length)+'</span><span id="qsc">النقاط: '+toAr(score)+'</span></div>';
+  h+='<div class="qtext">'+Q.q+'</div><div class="opts">';
+  Q.o.forEach(function(op,k){h+='<button class="opt" type="button" onclick="answer('+k+')"><span class="mk">'+marks[k]+'</span><span dir="auto">'+op+'</span></button>'});
+  h+='</div><div class="explain" id="explain"></div><div class="navbtns"><span></span><button class="btn btn-main" id="nextQ" onclick="nextQ()" disabled>التالي ‹</button></div>';
+  document.getElementById('qwrap').innerHTML=h;
+}
+function answer(k){
+  if(answered) return; answered=true;
+  var Q=QUIZ[qi], opts=document.querySelectorAll('#qwrap .opt');
+  [].forEach.call(opts,function(o){o.classList.add('locked')});
+  opts[Q.a].classList.add('correct');
+  if(k===Q.a) score++; else opts[k].classList.add('wrong');
+  var ex=document.getElementById('explain');
+  ex.innerHTML=(k===Q.a?'✅ إجابة صحيحة! ':'❌ ليست صحيحة. ')+Q.e; ex.classList.add('show');
+  document.getElementById('nextQ').disabled=false;
+  document.getElementById('qsc').textContent='النقاط: '+toAr(score);
+}
+function nextQ(){qi++;renderQ()}
+function renderResult(){
+  document.getElementById('qbar').style.width='100%';
+  var pct=Math.round(score/QUIZ.length*100);
+  var msg=pct>=80?"ممتاز! أتقنت الحصة.":pct>=50?"جيد، راجع النقاط التي أخطأت فيها.":"لا بأس، أعد قراءة المحطات ثم حاول مجدداً.";
+  var nx=L.next?'<a class="btn btn-main" style="text-decoration:none" href="'+L.next[0]+'">'+L.next[1]+' ‹</a>':'';
+  document.getElementById('qwrap').innerHTML='<div class="result"><div class="scorebig">'+toAr(score)+'/'+toAr(QUIZ.length)+'</div><p class="lead" style="margin:10px 0">'+msg+'</p><div class="navbtns" style="justify-content:center;gap:10px;flex-wrap:wrap"><button class="btn btn-ghost" onclick="go(0)">↺ من البداية</button><button class="btn btn-ghost" onclick="startQuiz()">أعد التقويم</button>'+nx+'</div></div>';
+}
+</script>
+</body></html>
